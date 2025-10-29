@@ -1,0 +1,127 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card{
+   width: 70%;
+    height: 60vh;
+    background: #ccc;
+    border-radius: 12px;
+    margin: 0 auto;
+}
+.box{
+    width: 100%;
+    float: left;
+    /* background: yellow; */
+    margin-top: 3vh;
+}
+.logo1{
+    width: 15%;
+    height: auto;
+    float: left;
+    margin-left: 10%;
+    margin-right: 5%;
+}
+.top{
+    width: 60%;
+    height: 7vh;
+    background: #ccc;
+    border-radius: 7px;
+    float: left;
+}
+h1{
+    text-align: center;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 40px;
+    margin-top: 150px;
+    color: #ff1919;
+}
+.opcoes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+
+  }
+button{
+    margin-top: 10%;
+    margin-left: 30%;
+    width: 40%;
+    height: 5vh;
+    background: #ff1919;
+    border-radius: 10px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    color: #ccc;
+}
+ .login-com {
+    font-weight: bold;
+    margin-top: 15px;
+    
+  }
+  .social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+    margin-left: 39%;
+    
+  }
+   .social-icons img {
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+  }
+#Usuario{
+    width: 50%;
+    height: 6%;
+    margin-top: 80px;
+    margin-left: 25%;
+
+}
+#Senha{
+    width: 50%;
+    height: 6%;
+    margin-top: 10px;
+    margin-left: 25%;
+}
+.opcoes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+  }
+  
+  .opcoes a {
+    color: blue;
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+  
+p{
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 80%;
+    margin-left: 46%;
+    margin-top: 6px;
+}
+.footer-text {
+    font-weight: bold;
+    margin-top: 15px;
+  }
+  
+  .footer-text a {
+    color: blue;
+    text-decoration: none;
+    font-size: 0.9rem;
+    text-align: center;
+  }
+  #chek{
+    margin-left:25% ;
+
+  }
+  #asenha{
+    margin-left:20% ;
+
+  }
